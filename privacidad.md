@@ -4,8 +4,8 @@ Política de privacidad de Time Work
 
 Esta política explica qué datos se tratan al usar la aplicación Time Work (com.espinosag.timework), un temporizador de ejercicio y descanso.
 
-Responsable: [TU NOMBRE Y APELLIDOS]
-Contacto: [TU CORREO]
+Responsable: Jose Enrique Espinosa García
+Contacto: je.espinosa.g@gmail.com
 
 Datos que trata la aplicación
 
