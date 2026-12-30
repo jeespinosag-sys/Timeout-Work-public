@@ -43,7 +43,7 @@ El tratamiento publicitario personalizado se basa en tu consentimiento. La preve
 
 Tus derechos
 
-Puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento, escribiendo a [TU CORREO]. También puedes reclamar ante la Agencia Española de Protección de Datos.
+Puedes solicitar el acceso, la rectificación, la supresión, la oposición, la limitación o la portabilidad de tus datos, y retirar tu consentimiento, escribiendo a je.espinosa.g@gmail.com. También puedes reclamar ante la Agencia Española de Protección de Datos.
 
 Menores
 
